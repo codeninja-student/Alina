@@ -1,0 +1,28 @@
+import turtle
+screen =turtle.Screen()
+tiny_turtle =turtle.Turtle()
+tiny_turtle.forward(100)
+tiny_turtle.right(120)
+tiny_turtle.forward(100)
+tiny_turtle.right(120)
+tiny_turtle.forward(100)
+size=10
+for i in range(50):
+    tiny_turtle.forward(100)
+    tiny_turtle.color("lightblue")
+    tiny_turtle.right(100)
+    tiny_turtle.circle(size)
+    tiny_turtle.color("purple")
+    size=size+20
+    tiny_turtle.forward(50)
+    tiny_turtle.color("red")
+    tiny_turtle.right(45)
+    tiny_turtle.forward(50)
+    tiny_turtle.color("green")
+    tiny_turtle.left(90)
+    tiny_turtle.forward(50)
+    tiny_turtle.right(45)
+    tiny_turtle.color("orange")
+    tiny_turtle.forward(50)
+    tiny_turtle.left(90)
+screen.mainloop()
